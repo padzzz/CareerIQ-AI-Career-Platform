@@ -347,7 +347,8 @@ The application logic, feature integration, testing, and final implementation we
 **Padma K.**
 
 GitHub: https://github.com/padzzz
-
+live link :https://career-iq-ai-career-platform.vercel.app/?utm_source
+project demo:https://drive.google.com/file/d/1z7UStOv7BPHB1Jk3zZ6ee1u-JQ2SHqP7/view?usp=drivesdk
 ---
 
 CareerIQ – AI-Powered Career Intelligence Assistant
